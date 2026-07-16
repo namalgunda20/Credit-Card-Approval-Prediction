@@ -19,7 +19,7 @@ Badge [source](https://shields.io/)
 
 ## Authors
 
-- [premkumarui](https://github.com/premkumaraiml41-ui)
+- [namal](https://github.com/namalgunda20)
 
 ## Table of Contents
 
@@ -123,7 +123,7 @@ git init
 Clone the project
 
 ```bash
-git clone https://github.com/premkumar_ul/Credit-card-approval-prediction-classification.git
+git clone https://github.com/namalgunda20/Credit-Card-Approval-Prediction
 ```
 
 enter the project directory
@@ -157,9 +157,6 @@ streamlit run cc_approval_pred.py
 ```
 If you are having issue with streamlit, please follow [this tutorial on how to set up streamlit](https://docs.streamlit.io/library/get-started/installation)
 
-## Explore the notebook
-
-To explore the notebook file [here](https://nbviewer.org/github/premkumar_ul/Income-classification/blob/master/Income_Classification.ipynb)
 
 ## Deployment on streamlit
 
