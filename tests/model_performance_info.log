@@ -1,0 +1,18 @@
+2023-10-27 18:31:27,306 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:27,316 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:27,317 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:27,331 - tests/model_testing - ERROR - The model's prediction didn't match with the expected output.
+2023-10-27 18:31:27,334 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:27,346 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:51,618 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:51,630 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:51,637 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:51,646 - tests/model_testing - ERROR - The model's prediction didn't match with the expected output.
+2023-10-27 18:31:51,654 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2023-10-27 18:31:51,663 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,803 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,804 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,805 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,807 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,807 - tests/model_testing - INFO - The model's prediction matched the expected output.
+2026-07-16 19:44:08,809 - tests/model_testing - INFO - The model's prediction matched the expected output.
